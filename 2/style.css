@@ -1,0 +1,36 @@
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.season {
+  margin-bottom: 20px;
+}
+
+.season > li {
+  font-weight: normal;
+  font-size: 1.2em;
+}
+
+.season-icon {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.months {
+  margin-left: 30px;
+}
+
+.months li {
+  font-weight: normal;
+  margin-bottom: 5px;
+}
+
+.month-icon {
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+  margin-right: 6px;
+}

@@ -1,0 +1,57 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f8ff;
+  margin: 40px;
+}
+
+h1 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 30px;
+}
+
+ul.todo-list {
+  list-style-type: none;
+  padding: 0;
+  max-width: 600px;
+  margin: auto;
+}
+
+ul.todo-list li {
+  padding: 10px 15px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+ul.todo-list li:nth-child(odd) {
+  background-color: #cce6ff;
+}
+
+ul.todo-list li:nth-child(even) {
+  background-color: #b3daff;
+}
+
+.done {
+  background-color: #d9d9d9 !important;
+}
+
+.checkbox {
+  font-size: 20px;
+}
+
+.task-text {
+  flex-grow: 1;
+}
+
+.done .task-text {
+  text-decoration: line-through;
+  color: #555;
+}
+
+.cross {
+  color: red;
+  font-size: 14px;
+  margin-left: 4px;
+}
